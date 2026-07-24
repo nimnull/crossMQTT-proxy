@@ -23,7 +23,7 @@ paho-mqtt = "^2.0.0"
 
 [tool.poetry.group.dev.dependencies]
 pre-commit = "^3.0.4"
-setuptools = "^69.1.0"
+setuptools = ">=69.1,<84.0"
 
 
 [build-system]
